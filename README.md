@@ -51,4 +51,4 @@ Your site will be live in minutes!
 
 ## Support
 
-For issues or questions, contact: odessamedicalhospital@gmail.com
+For issues or questions, contact: Veronalina67@gmail.com
