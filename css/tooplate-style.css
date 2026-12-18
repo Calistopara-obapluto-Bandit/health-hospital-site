@@ -144,6 +144,23 @@ http://www.tooplate.com/view/2098-health
     background: #4267b2;
   }
 
+  #news .row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  #news .row > .col-md-12 {
+    width: 100%;
+  }
+
+  #news .row > .col-md-4 {
+    display: flex;
+  }
+
+  #news .news-thumb {
+    width: 100%;
+  }
+
   .news-thumb {
     background: #ffffff;
     border-radius: 10px;

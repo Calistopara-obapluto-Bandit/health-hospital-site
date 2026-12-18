@@ -26,8 +26,12 @@
     $(function() {
       $('.navbar-default a, #home a, footer a').on('click', function(event) {
         var $anchor = $(this);
+        var target = $anchor.attr('href');
+        if (!target || target === '#' || target.charAt(0) !== '#' || $(target).length === 0) {
+          return;
+        }
           $('html, body').stop().animate({
-            scrollTop: $($anchor.attr('href')).offset().top - 49
+            scrollTop: $(target).offset().top - 49
           }, 1000);
             event.preventDefault();
       });
